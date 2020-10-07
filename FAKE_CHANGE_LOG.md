@@ -25,3 +25,4 @@
 2020-10-06 20:43:13 +0000 - update docs
 2020-10-06 17:54:54 +0000 - refactor module
 2020-10-06 19:36:30 +0000 - update code
+2020-10-07 11:08:26 +0000 - improve function
